@@ -1,19 +1,19 @@
 <h1 align="center">👋 Hi, I'm Brandon Allshouse</h1>
-<h3 align="center">Cybersecurity Student @ Slippery Rock University</h3>
+<h3 align="center">Cybersecurity Student @ Slippery Rock University | SOC Automation Intern @ Sandisk</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%F0%9F%94%91;Python+%7C+JavaScript+%7C+C%2B%2B+%7C+Docker+%7C+AWS;Lifelong+Learner+and+Builder+of+Cool+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%F0%9F%94%91;SOC+Automation+%7C+Python+%7C+PowerShell+%7C+Bash;Blue+Team+%7C+Detection+%7C+Security+Automation" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🧠 About Me
 
-- 🎓 Junior year **Cybersecurity student** at Slippery Rock University  
-- 🔐 Focused on **ethical hacking**, **cloud security**, and automation  
-- 🧰 Building with Python, JavaScript, and C++  
-- ☁️ Learning to secure cloud-native applications with **AWS & Docker**
-- 💡 Passionate about understanding how systems work and how to protect them
+- 🎓 Senior year **Cybersecurity student** at Slippery Rock University  
+- 🔐 Focused on **SOC automation**, **detection engineering**, and **blue team operations**  
+- 🧰 Building security tooling and automation with Python, PowerShell, and Bash  
+- ☁️ Experience securing cloud-native applications with **AWS, Azure & Docker**
+- 📋 Familiar with **NIST CSF**, **MITRE ATT&CK**, and **CIS Benchmarks**
 - 🌱 Always exploring new security tools and techniques
 
 <br />
@@ -24,14 +24,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell Badge" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash Badge" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Badge" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++ Badge" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash Badge" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Badge" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Badge" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Badge" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Badge" />
 </p>
 
@@ -70,5 +72,5 @@
 ---
 
 <p align="center">
-  🚀 <strong>Always open to discussing cybersecurity, collaborating on projects, or connecting with fellow security enthusiasts!</strong> 🔐
+  🚀 <strong>Always open to discussing security operations, automation, or connecting with fellow blue teamers!</strong> 🔐
 </p>
