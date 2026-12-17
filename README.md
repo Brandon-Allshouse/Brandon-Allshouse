@@ -1,15 +1,16 @@
 <h1 align="center">👋 Hi, I'm Brandon Allshouse</h1>
-<h3 align="center">Cybersecurity Student @ Slippery Rock University | Security Automation Engineer I @ Sandisk</h3>
+<h3 align="center">Security Automation Engineer I @ Sandisk | B.S. Cybersecurity, Slippery Rock University</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%F0%9F%94%91;SOC+Automation+%7C+Python+%7C+PowerShell+%7C+Bash;Blue+Team+%7C+Detection+%7C+Security+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Security+Automation+Engineer+%F0%9F%94%91;SOC+Automation+%7C+Python+%7C+PowerShell+%7C+Bash;Blue+Team+%7C+Detection+%7C+Security+Automation" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🧠 About Me
 
-- 🎓 Senior year **Cybersecurity student** at Slippery Rock University  
+- 💼 **Security Automation Engineer I** at **Sandisk**
+- 🎓 B.S. in **Cybersecurity** from Slippery Rock University (Class of 2026)
 - 🔐 Focused on **SOC automation**, **detection engineering**, and **blue team operations**  
 - 🧰 Building security tooling and automation with Python, PowerShell, and Bash  
 - ☁️ Experience securing cloud-native applications with **AWS, Azure & Docker**
