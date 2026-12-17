@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Brandon Allshouse</h1>
-<h3 align="center">Cybersecurity Student @ Slippery Rock University | SOC Automation Intern @ Sandisk</h3>
+<h3 align="center">Cybersecurity Student @ Slippery Rock University | Security Automation Engineer I @ Sandisk</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%F0%9F%94%91;SOC+Automation+%7C+Python+%7C+PowerShell+%7C+Bash;Blue+Team+%7C+Detection+%7C+Security+Automation" alt="Typing SVG" />
